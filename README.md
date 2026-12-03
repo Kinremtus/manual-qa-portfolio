@@ -42,7 +42,7 @@
 
 ## Инструменты
 
-- Chrome DevTools
+- DevTools (Zen Browser, движок Firefox)
 - Git, GitHub
 - Linux
 - Markdown

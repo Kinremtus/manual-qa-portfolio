@@ -2,7 +2,7 @@
 
 **Проект:** SauceDemo
 **Тип тестирования:** Функциональное
-**Окружение:** Desktop, Linux, Chromium
+**Окружение:** Desktop, Linux, Zen Browser (движок Firefox)
 **Тестовые данные:** `problem_user` / `secret_sauce`
 **Severity:** Minor
 **Priority:** Low

@@ -1,42 +1,62 @@
-# Manual QA Portfolio
+# Портфолио Manual QA
 
-Portfolio of practical work in software testing.
+Практические работы по тестированию ПО: тестовая документация, баг-репорты и результаты прогонов.
 
-## About
+## Обо мне
 
-I'm an aspiring Junior Manual QA Engineer developing skills in functional and exploratory testing.
+Начинающий Junior Manual QA. Практикуюсь на учебных стендах: функциональное и
+исследовательское тестирование, тест-дизайн, оформление документации, баг-репорты
+с доказательствами.
 
-This repository contains examples of my testing documentation and practical exercises.
-
-## Projects
+## Проекты
 
 ### SauceDemo
 
-Functional and exploratory testing of the SauceDemo web application.
+Функциональное и исследовательское тестирование демо-магазина
+[https://www.saucedemo.com/](https://www.saucedemo.com/).
 
-**Test documentation:**
-- [Test Checklist](saucedemo/test-checklist.md)
-- [Test Cases](saucedemo/test-cases.md)
-- [Test Execution Results](saucedemo/test-results.md)
+**Тестовые данные:** `standard_user` / `secret_sauce`, `problem_user` / `secret_sauce`.
 
-**Bug Reports:**
-- [BUG-001: Checkout with an empty cart](saucedemo/bug-reports/empty-cart-checkout.md)
-- [BUG-002: Incorrect product images](saucedemo/bug-reports/incorrect-product-images.md)
+| Документ | Что внутри | Статус | Ссылка |
+|---|---|---|---|
+| Чек-лист | 30 проверок по 5 блокам | Готово | [test-checklist.md](saucedemo/test-checklist.md) |
+| Тест-кейсы | 6 кейсов с шагами и ожидаемым результатом | Готово | [test-cases.md](saucedemo/test-cases.md) |
+| Результаты прогона | Таблица прогона и выводы | Готово | [test-results.md](saucedemo/test-results.md) |
+| BUG-001 | Заказ с пустой корзиной | Open | [empty-cart-checkout.md](saucedemo/bug-reports/empty-cart-checkout.md) |
+| BUG-002 | Подмена изображений товаров у `problem_user` | Open | [incorrect-product-images.md](saucedemo/bug-reports/incorrect-product-images.md) |
 
-## Skills
+## Дефекты
 
-- Manual Testing
-- Functional Testing
-- Exploratory Testing
-- Test Case Design
-- Checklist Creation
-- Bug Reporting
-- Web Application Testing
+| ID | Заголовок | Severity | Priority | Статус |
+|---|---|---|---|---|
+| BUG-001 | Заказ оформляется с пустой корзиной | Major | High | Open |
+| BUG-002 | У `problem_user` все товары с одним изображением | Minor | Low | Open |
 
-## Tools and Technologies
+## Навыки
 
-- Git
-- GitHub
+- Manual Testing, Functional Testing, Exploratory Testing
+- Тест-дизайн: классы эквивалентности, граничные значения
+- Тестовая документация: чек-лист, тест-кейс, баг-репорт, тест-план
+- Тестирование веб-приложений: DevTools, HTTP, работа с формами
+- Git и GitHub
+
+## Инструменты
+
+- Chrome DevTools
+- Git, GitHub
 - Linux
-- AI-assisted tools
+- Markdown
 
+## Структура репозитория
+
+```
+.
+├── README.md
+└── saucedemo/
+    ├── test-checklist.md
+    ├── test-cases.md
+    ├── test-results.md
+    └── bug-reports/
+        ├── empty-cart-checkout.md
+        └── incorrect-product-images.md
+```

@@ -1,4 +1,4 @@
-# SauceDemo — Test Cases
+# SauceDemo — тест-кейсы
 
 **Объект тестирования:** интернет-магазин SauceDemo
 
